@@ -68,3 +68,7 @@ dotnet test
 ```
 
 DNSの読み書きには Windows の API (`GetInterfaceDnsSettings` / `SetInterfaceDnsSettings`) を使っています。
+
+## ライセンス
+
+[MIT License](LICENSE)
