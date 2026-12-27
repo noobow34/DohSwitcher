@@ -2,6 +2,15 @@
 
 Windows 11 の DNS と DNS over HTTPS (DoH) を、画面で確認しながら切り替えるツールです。
 
+**[ダウンロード (DohSwitcher.exe)](https://github.com/noobow34/DohSwitcher/releases/latest/download/DohSwitcher.exe)** ・ [更新履歴](https://github.com/noobow34/DohSwitcher/releases)
+
+インストールは不要です。ダウンロードしてそのまま起動できます。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+  <img src="docs/screenshot-light.png" alt="DohSwitcherの画面。DNSが暗号化されていることと、IPv4 / IPv6のDNSサーバー、プロファイルの一覧を表示している" width="700">
+</picture>
+
 ## できること
 
 - **状態の確認** … 選んだアダプターのDNSが暗号化されているかを、IPv4 / IPv6 ごとに表示
@@ -32,7 +41,7 @@ Windows 11 の DNS と DNS over HTTPS (DoH) を、画面で確認しながら切
 
 - 表示しているのは Windows の設定内容です。VPN やブラウザー独自の「セキュアDNS」が有効な場合、そちらのDNSが使われることがあります。
 - Wi-Fi ごとに専用のDNSが設定されていると、そちらが優先されます。その場合は画面に表示します。
-- 署名していないため、初回起動時に SmartScreen の警告が出ることがあります。
+- 署名していないため、初回起動時に SmartScreen の警告が出ることがあります。「詳細情報」→「実行」で起動できます。
 
 ## プロファイルの保存場所
 
