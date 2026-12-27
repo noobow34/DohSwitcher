@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DohSwitcher/DohSwitcher.csproj" />
+  <Project Path="DohSwitcher.Test/DohSwitcher.Test.csproj" />
+</Solution>

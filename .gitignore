@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+publish/
+*.user
+# 個人用のプロファイル (公開しない)
+*.local.json
